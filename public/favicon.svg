@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <radialGradient id="emeraldBg" cx="50%" cy="35%" r="70%">
+      <stop offset="0%" stop-color="#064E3B" />
+      <stop offset="100%" stop-color="#012217" />
+    </radialGradient>
+    <linearGradient id="goldGrad" x1="12" y1="8" x2="54" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF5D1" />
+      <stop offset="48%" stop-color="#D4AF37" />
+      <stop offset="100%" stop-color="#9A782C" />
+    </linearGradient>
+  </defs>
+  <!-- Royal emerald rounded badge with subtle gold rim -->
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#emeraldBg)" stroke="url(#goldGrad)" stroke-width="2.5" />
+  <!-- Delicate inner Islamic 8-point star outline -->
+  <g stroke="#D4AF37" stroke-opacity="0.35" stroke-width="1" fill="none">
+    <rect x="13" y="13" width="38" height="38" />
+    <rect x="13" y="13" width="38" height="38" transform="rotate(45 32 32)" />
+  </g>
+  <!-- Golden crescent moon -->
+  <path
+    d="M39.2 15.8A17.2 17.2 0 1 0 47.8 39.2A13.6 13.6 0 1 1 39.2 15.8Z"
+    fill="url(#goldGrad)"
+  />
+  <!-- Small golden star -->
+  <path
+    d="M42.5 21.5L43.7 24.8L47.1 24.9L44.4 26.9L45.3 30.2L42.5 28.2L39.7 30.2L40.6 26.9L37.9 24.9L41.3 24.8L42.5 21.5Z"
+    fill="#FFF5D1"
+  />
+</svg>
