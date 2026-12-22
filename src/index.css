@@ -1,0 +1,248 @@
+@import "tailwindcss";
+
+@theme {
+  --color-emerald-royal: #064E3B;
+  --color-emerald-deep: #013220;
+  --color-emerald-abyss: #012217;
+  --color-gold-champagne: #D4AF37;
+  --color-gold-antique: #B89B5E;
+  --color-gold-soft: #E8CF82;
+  --color-ivory: #FFFDF5;
+  --color-pearl: #FFFFFF;
+  --color-midnight: #081C30;
+  --color-cream: #F8F3E7;
+  --color-beige: #E8DCC5;
+
+  --font-display: "Cinzel", Georgia, "Times New Roman", serif;
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-arabic: "Amiri", "Traditional Arabic", "Scheherazade New", serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #012217;
+    color: #FFFDF5;
+    font-family: var(--font-serif);
+    overflow-x: hidden;
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: #012217;
+    color: #FFFDF5;
+  }
+
+  /* Custom refined scrollbar */
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #011f15;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: linear-gradient(180deg, #D4AF37, #8a6e2f);
+    border-radius: 3px;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-serif-luxury {
+  font-family: var(--font-serif);
+}
+
+.font-arabic {
+  font-family: var(--font-arabic);
+}
+
+.gold-text {
+  background: linear-gradient(
+    135deg,
+    #f6e5b0 0%,
+    #d4af37 32%,
+    #fff4cc 52%,
+    #b89b5e 78%,
+    #e8cf82 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.gold-text-embossed {
+  background: linear-gradient(
+    180deg,
+    #fff5d1 0%,
+    #e8cf82 28%,
+    #d4af37 56%,
+    #9f7d32 88%,
+    #d4af37 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 2px 12px rgba(212, 175, 55, 0.28));
+}
+
+.royal-panel {
+  background: linear-gradient(
+    160deg,
+    rgba(1, 44, 30, 0.86) 0%,
+    rgba(1, 28, 19, 0.90) 60%,
+    rgba(8, 28, 48, 0.86) 100%
+  );
+  border: 1px solid rgba(212, 175, 55, 0.34);
+  box-shadow:
+    0 24px 70px rgba(0, 0, 0, 0.55),
+    inset 0 1px 0 rgba(255, 244, 204, 0.14),
+    inset 0 0 40px rgba(212, 175, 55, 0.04);
+}
+
+.ivory-panel {
+  background: linear-gradient(
+    165deg,
+    rgba(255, 253, 245, 0.96) 0%,
+    rgba(248, 243, 231, 0.94) 100%
+  );
+  border: 1px solid rgba(184, 155, 94, 0.55);
+  box-shadow:
+    0 24px 70px rgba(0, 0, 0, 0.45),
+    inset 0 0 0 6px rgba(255, 253, 245, 0.6),
+    inset 0 0 0 7px rgba(212, 175, 55, 0.35);
+}
+
+.btn-royal-gold {
+  background: linear-gradient(135deg, #e8cf82 0%, #d4af37 45%, #a88332 100%);
+  color: #012217;
+  box-shadow:
+    0 10px 30px rgba(212, 175, 55, 0.28),
+    inset 0 1px 0 rgba(255, 255, 255, 0.5);
+  transition: transform 180ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 180ms ease, filter 180ms ease;
+}
+
+.btn-royal-gold:hover {
+  filter: brightness(1.06);
+  transform: translateY(-1px);
+  box-shadow:
+    0 14px 36px rgba(212, 175, 55, 0.42),
+    inset 0 1px 0 rgba(255, 255, 255, 0.65);
+}
+
+.btn-royal-gold:active {
+  transform: translateY(0px);
+}
+
+.btn-royal-outline {
+  background: rgba(1, 34, 23, 0.72);
+  border: 1px solid rgba(212, 175, 55, 0.48);
+  color: #F8F3E7;
+  transition: background-color 180ms ease, border-color 180ms ease, transform 180ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.btn-royal-outline:hover {
+  background: rgba(6, 78, 59, 0.85);
+  border-color: rgba(232, 207, 130, 0.85);
+  transform: translateY(-1px);
+}
+
+/* Arch silhouette clip */
+.mughal-arch-top {
+  border-top-left-radius: 999px;
+  border-top-right-radius: 999px;
+}
+
+/* Subtle Islamic tile pattern background */
+.islamic-lattice-bg {
+  background-image: radial-gradient(rgba(212, 175, 55, 0.09) 1px, transparent 1px),
+    radial-gradient(rgba(212, 175, 55, 0.06) 1px, transparent 1px);
+  background-size: 36px 36px;
+  background-position: 0 0, 18px 18px;
+}
+
+@keyframes slowSpin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes slowSpinReverse {
+  from {
+    transform: rotate(360deg);
+  }
+  to {
+    transform: rotate(0deg);
+  }
+}
+
+@keyframes gentleSway {
+  0%, 100% {
+    transform: rotate(-3.2deg);
+  }
+  50% {
+    transform: rotate(3.2deg);
+  }
+}
+
+@keyframes gentleFloat {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+@keyframes shimmerLine {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(200%);
+  }
+}
+
+.animate-slow-spin {
+  animation: slowSpin 38s linear infinite;
+}
+
+.animate-slow-spin-reverse {
+  animation: slowSpinReverse 52s linear infinite;
+}
+
+.animate-lantern-sway {
+  transform-origin: top center;
+  animation: gentleSway 5.5s ease-in-out infinite;
+}
+
+.animate-lantern-sway-delayed {
+  transform-origin: top center;
+  animation: gentleSway 6.6s ease-in-out -2.1s infinite;
+}
+
+.animate-gentle-float {
+  animation: gentleFloat 4.8s ease-in-out infinite;
+}
+
+.animate-shimmer-bar {
+  animation: shimmerLine 2.4s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-slow-spin,
+  .animate-slow-spin-reverse,
+  .animate-lantern-sway,
+  .animate-lantern-sway-delayed,
+  .animate-gentle-float,
+  .animate-shimmer-bar {
+    animation: none !important;
+  }
+}

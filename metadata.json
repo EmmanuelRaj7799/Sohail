@@ -1,0 +1,6 @@
+{
+  "name": "Mohammed Sohail — Royal Wedding Invitation",
+  "description": "A luxury 3D scroll-based interactive Islamic wedding invitation celebrating the Nikah and Valima ceremonies of Mohammed Sohail.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
